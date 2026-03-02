@@ -1,0 +1,19 @@
+data:
+  root_dir: ./data
+  dataset_name: QM9_2000
+  cache_dir: ./artifacts/cache
+
+backend:
+  device: cpu
+  num_workers: 0
+
+quantum:
+  backend: pennylane
+  diff_method: parameter_shift
+  optimizer_mode: torch
+
+training:
+  seed: 42
+  batch_size: 32
+  epochs: 5
+  learning_rate: 0.001
